@@ -1,0 +1,5 @@
+priority_tier,customers,associated_mrr,expected_rev_at_risk,avg_churn_prob_pct,avg_tenure_months,top_risk_factor
+Priority 1: High Risk / High Revenue,337,30885.15,23566.48,76.4,20.2,Month-to-month contract; Electronic check billing; Fiber optic plan
+Priority 2: High Risk / Moderate Revenue,294,17506.2,13343.25,75.7,6.1,Month-to-month contract; Short tenure (1m); Electronic check billing
+Priority 3: Medium Risk,1270,90174.45,44154.55,49.2,28.9,Month-to-month contract; Fiber optic plan; No Online Security
+Monitor: Low Risk,3273,178419.95,27931.74,13.6,45.6,Stable profile — no major risk flags

@@ -1,0 +1,127 @@
+{
+  "method": "SHAP TreeExplainer (mean |SHAP value|)",
+  "sample_size": 500,
+  "note": "Feature importance reflects predictive association used by the model \u2014 it does NOT prove causal impact.",
+  "top_features": [
+    {
+      "feature": "Contract: Month-to-month",
+      "importance": 0.076,
+      "direction": 0.991,
+      "effect_label": "Increases predicted churn risk"
+    },
+    {
+      "feature": "Tenure (months)",
+      "importance": 0.0555,
+      "direction": -0.895,
+      "effect_label": "Decreases predicted churn risk"
+    },
+    {
+      "feature": "OnlineSecurity: No",
+      "importance": 0.0347,
+      "direction": 0.985,
+      "effect_label": "Increases predicted churn risk"
+    },
+    {
+      "feature": "InternetService: Fiber optic",
+      "importance": 0.0336,
+      "direction": 0.98,
+      "effect_label": "Increases predicted churn risk"
+    },
+    {
+      "feature": "Contract: Two year",
+      "importance": 0.031,
+      "direction": -0.987,
+      "effect_label": "Decreases predicted churn risk"
+    },
+    {
+      "feature": "Total Charges ($)",
+      "importance": 0.0298,
+      "direction": -0.718,
+      "effect_label": "Decreases predicted churn risk"
+    },
+    {
+      "feature": "TechSupport: No",
+      "importance": 0.0239,
+      "direction": 0.977,
+      "effect_label": "Increases predicted churn risk"
+    },
+    {
+      "feature": "PaymentMethod: Electronic check",
+      "importance": 0.023,
+      "direction": 0.965,
+      "effect_label": "Increases predicted churn risk"
+    },
+    {
+      "feature": "Avg Monthly Spend ($)",
+      "importance": 0.017,
+      "direction": 0.833,
+      "effect_label": "Increases predicted churn risk"
+    },
+    {
+      "feature": "Monthly Charges ($)",
+      "importance": 0.017,
+      "direction": 0.799,
+      "effect_label": "Increases predicted churn risk"
+    },
+    {
+      "feature": "Has Security or Tech Support",
+      "importance": 0.0157,
+      "direction": -0.957,
+      "effect_label": "Decreases predicted churn risk"
+    },
+    {
+      "feature": "InternetService: DSL",
+      "importance": 0.0149,
+      "direction": -0.938,
+      "effect_label": "Decreases predicted churn risk"
+    },
+    {
+      "feature": "OnlineBackup: No",
+      "importance": 0.0128,
+      "direction": 0.967,
+      "effect_label": "Increases predicted churn risk"
+    },
+    {
+      "feature": "OnlineSecurity: Yes",
+      "importance": 0.0087,
+      "direction": -0.962,
+      "effect_label": "Decreases predicted churn risk"
+    },
+    {
+      "feature": "Automatic Payment Enabled",
+      "importance": 0.0086,
+      "direction": -0.925,
+      "effect_label": "Decreases predicted churn risk"
+    },
+    {
+      "feature": "Contract: One year",
+      "importance": 0.0074,
+      "direction": -0.863,
+      "effect_label": "Decreases predicted churn risk"
+    },
+    {
+      "feature": "StreamingMovies: No internet service",
+      "importance": 0.0071,
+      "direction": -0.981,
+      "effect_label": "Decreases predicted churn risk"
+    },
+    {
+      "feature": "PaperlessBilling: No",
+      "importance": 0.007,
+      "direction": -0.92,
+      "effect_label": "Decreases predicted churn risk"
+    },
+    {
+      "feature": "TechSupport: No internet service",
+      "importance": 0.0065,
+      "direction": -0.949,
+      "effect_label": "Decreases predicted churn risk"
+    },
+    {
+      "feature": "StreamingTV: No internet service",
+      "importance": 0.0064,
+      "direction": -0.965,
+      "effect_label": "Decreases predicted churn risk"
+    }
+  ]
+}

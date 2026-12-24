@@ -1,0 +1,107 @@
+{
+  "algorithm": "K-Means (StandardScaler normalized)",
+  "selected_k": 4,
+  "features_used": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "num_addon_services",
+    "churn_probability"
+  ],
+  "feature_selection_rationale": "Features capture lifecycle stage (tenure), current billing intensity (MonthlyCharges), cumulative relationship value (TotalCharges), bundle stickiness (num_addon_services), and model-estimated attrition risk (churn_probability). All features are z-score standardized so no single scale dominates Euclidean distance.",
+  "silhouette_score": 0.354,
+  "davies_bouldin_index": 1.0931,
+  "inertia": 10304.29,
+  "k_diagnostics": [
+    {
+      "k": 3,
+      "inertia": 12479.72,
+      "silhouette_score": 0.409,
+      "davies_bouldin_index": 0.8994
+    },
+    {
+      "k": 4,
+      "inertia": 10304.29,
+      "silhouette_score": 0.354,
+      "davies_bouldin_index": 1.0931
+    },
+    {
+      "k": 5,
+      "inertia": 8626.73,
+      "silhouette_score": 0.3345,
+      "davies_bouldin_index": 1.0302
+    },
+    {
+      "k": 6,
+      "inertia": 7436.54,
+      "silhouette_score": 0.3447,
+      "davies_bouldin_index": 0.9911
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": 3,
+      "count": 2187,
+      "share_pct": 31.05,
+      "avg_tenure": 7.8,
+      "avg_monthly_charges": 67.31,
+      "avg_total_charges": 572.88,
+      "avg_addon_services": 1.19,
+      "avg_churn_probability": 0.7132,
+      "actual_churn_rate_pct": 55.6,
+      "total_mrr": 147214.85,
+      "active_mrr": 60731.75,
+      "month_to_month_pct": 99.2,
+      "segment_name": "At-Risk Newcomers",
+      "description": "Short-tenure accounts with elevated predicted churn risk and high early-exit sensitivity."
+    },
+    {
+      "segment_id": 1,
+      "count": 1636,
+      "share_pct": 23.23,
+      "avg_tenure": 36.3,
+      "avg_monthly_charges": 76.25,
+      "avg_total_charges": 2701.23,
+      "avg_addon_services": 2.91,
+      "avg_churn_probability": 0.3819,
+      "actual_churn_rate_pct": 22.56,
+      "total_mrr": 124738.15,
+      "active_mrr": 93106.8,
+      "month_to_month_pct": 56.7,
+      "segment_name": "Mid-Tenure Core Subscribers",
+      "description": "Established, higher-spend accounts with moderate churn exposure; candidates for loyalty and bundle retention."
+    },
+    {
+      "segment_id": 2,
+      "count": 1533,
+      "share_pct": 21.77,
+      "avg_tenure": 63.4,
+      "avg_monthly_charges": 93.42,
+      "avg_total_charges": 5904.66,
+      "avg_addon_services": 4.36,
+      "avg_churn_probability": 0.2301,
+      "actual_churn_rate_pct": 11.74,
+      "total_mrr": 143216.55,
+      "active_mrr": 124897.35,
+      "month_to_month_pct": 14.4,
+      "segment_name": "High-Value Loyalists",
+      "description": "Long-tenured, multi-service subscribers generating strong recurring revenue with low churn."
+    },
+    {
+      "segment_id": 0,
+      "count": 1687,
+      "share_pct": 23.95,
+      "avg_tenure": 32.3,
+      "avg_monthly_charges": 24.27,
+      "avg_total_charges": 789.7,
+      "avg_addon_services": 0.18,
+      "avg_churn_probability": 0.1365,
+      "actual_churn_rate_pct": 6.16,
+      "total_mrr": 40947.05,
+      "active_mrr": 38249.85,
+      "month_to_month_pct": 33.0,
+      "segment_name": "Steady Budget Subscribers",
+      "description": "Established, lower-monthly-spend accounts (often DSL or phone-only) with durable retention."
+    }
+  ]
+}

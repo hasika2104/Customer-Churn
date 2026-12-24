@@ -1,0 +1,192 @@
+{
+  "dataset_name": "IBM Telco Customer Churn (WA_Fn-UseC_-Telco-Customer-Churn)",
+  "dataset_source_url": "https://www.kaggle.com/datasets/blastchar/telco-customer-churn",
+  "dataset_mirror_url": "https://raw.githubusercontent.com/treselle-systems/customer_churn_analysis/master/WA_Fn-UseC_-Telco-Customer-Churn.csv",
+  "raw_shape": {
+    "rows": 7043,
+    "columns": 21
+  },
+  "cleaned_shape": {
+    "rows": 7043,
+    "columns": 36
+  },
+  "explicit_null_values_raw": 0,
+  "explicit_null_values_by_col_raw": {
+    "customerID": 0,
+    "gender": 0,
+    "SeniorCitizen": 0,
+    "Partner": 0,
+    "Dependents": 0,
+    "tenure": 0,
+    "PhoneService": 0,
+    "MultipleLines": 0,
+    "InternetService": 0,
+    "OnlineSecurity": 0,
+    "OnlineBackup": 0,
+    "DeviceProtection": 0,
+    "TechSupport": 0,
+    "StreamingTV": 0,
+    "StreamingMovies": 0,
+    "Contract": 0,
+    "PaperlessBilling": 0,
+    "PaymentMethod": 0,
+    "MonthlyCharges": 0,
+    "TotalCharges": 0,
+    "Churn": 0
+  },
+  "blank_strings_detected_raw": {
+    "TotalCharges": 11
+  },
+  "invalid_total_charges_raw": {
+    "total": 11,
+    "with_tenure_zero": 11,
+    "with_tenure_positive": 0
+  },
+  "duplicate_rows_raw": 0,
+  "duplicate_customer_ids_raw": 0,
+  "service_inconsistencies_fixed": {
+    "phone_multiple_lines": 0,
+    "internet_addons": 0
+  },
+  "invalid_numeric_counts": {
+    "negative_tenure": 0,
+    "non_positive_monthly_charges": 0,
+    "negative_total_charges": 0,
+    "invalid_senior_citizen": 0
+  },
+  "missing_values_after_cleaning": 0,
+  "raw_dtypes": {
+    "customerID": "object",
+    "gender": "object",
+    "SeniorCitizen": "int64",
+    "Partner": "object",
+    "Dependents": "object",
+    "tenure": "int64",
+    "PhoneService": "object",
+    "MultipleLines": "object",
+    "InternetService": "object",
+    "OnlineSecurity": "object",
+    "OnlineBackup": "object",
+    "DeviceProtection": "object",
+    "TechSupport": "object",
+    "StreamingTV": "object",
+    "StreamingMovies": "object",
+    "Contract": "object",
+    "PaperlessBilling": "object",
+    "PaymentMethod": "object",
+    "MonthlyCharges": "float64",
+    "TotalCharges": "object",
+    "Churn": "object"
+  },
+  "cleaned_dtypes": {
+    "customerID": "object",
+    "gender": "object",
+    "SeniorCitizen": "int64",
+    "Partner": "object",
+    "Dependents": "object",
+    "tenure": "int64",
+    "PhoneService": "object",
+    "MultipleLines": "object",
+    "InternetService": "object",
+    "OnlineSecurity": "object",
+    "OnlineBackup": "object",
+    "DeviceProtection": "object",
+    "TechSupport": "object",
+    "StreamingTV": "object",
+    "StreamingMovies": "object",
+    "Contract": "object",
+    "PaperlessBilling": "object",
+    "PaymentMethod": "object",
+    "MonthlyCharges": "float64",
+    "TotalCharges": "float64",
+    "Churn": "object",
+    "total_charges_was_missing": "int64",
+    "churn_flag": "int64",
+    "senior_citizen_label": "object",
+    "tenure_group": "object",
+    "monthly_charge_tier": "object",
+    "is_month_to_month": "int64",
+    "contract_type_group": "object",
+    "auto_pay_flag": "int64",
+    "is_electronic_check": "int64",
+    "num_addon_services": "int64",
+    "has_security_or_support": "int64",
+    "has_streaming": "int64",
+    "avg_monthly_spend": "float64",
+    "has_internet": "int64",
+    "has_phone": "int64"
+  },
+  "class_distribution": {
+    "counts": {
+      "No": 5174,
+      "Yes": 1869
+    },
+    "percentages": {
+      "No": 73.46,
+      "Yes": 26.54
+    },
+    "imbalance_ratio_no_to_yes": 2.77
+  },
+  "outlier_summary_iqr": {
+    "tenure": {
+      "q1": 9.0,
+      "q3": 55.0,
+      "iqr": 46.0,
+      "lower_bound": -60.0,
+      "upper_bound": 124.0,
+      "count": 0,
+      "pct": 0.0,
+      "min": 0.0,
+      "max": 72.0
+    },
+    "MonthlyCharges": {
+      "q1": 35.5,
+      "q3": 89.85,
+      "iqr": 54.35,
+      "lower_bound": -46.02,
+      "upper_bound": 171.38,
+      "count": 0,
+      "pct": 0.0,
+      "min": 18.25,
+      "max": 118.75
+    },
+    "TotalCharges": {
+      "q1": 398.55,
+      "q3": 3786.6,
+      "iqr": 3388.05,
+      "lower_bound": -4683.52,
+      "upper_bound": 8868.67,
+      "count": 0,
+      "pct": 0.0,
+      "min": 0.0,
+      "max": 8684.8
+    }
+  },
+  "cleaning_actions": [
+    "Verified 0 exact duplicate rows and 0 duplicate customerIDs.",
+    "Trimmed leading/trailing whitespace in `TotalCharges`.",
+    "Converted `TotalCharges` from object to float64 and imputed 11 blank-string records where `tenure == 0` with `0.00` (new accounts prior to first billing cycle).",
+    "Engineered 14 analytical & modeling features (churn_flag, senior_citizen_label, tenure_group, monthly_charge_tier, contract_type_group, auto_pay_flag, is_electronic_check, is_month_to_month, num_addon_services, has_security_or_support, has_streaming, avg_monthly_spend, has_internet, has_phone).",
+    "Passed all 10 automated schema, range, type, and uniqueness validation checks."
+  ],
+  "validation": {
+    "all_passed": true,
+    "checks": {
+      "no_nulls_in_required_cols": true,
+      "unique_customer_ids": true,
+      "valid_churn_values": true,
+      "valid_senior_citizen_values": true,
+      "non_negative_tenure": true,
+      "positive_monthly_charges": true,
+      "non_negative_total_charges": true,
+      "total_charges_is_numeric": true,
+      "monthly_charges_is_numeric": true,
+      "tenure_is_integer": true
+    }
+  },
+  "limitations": [
+    "No customer signup dates or observation timestamps are present; true calendar-month cohort analysis cannot be computed without fabricating dates.",
+    "Exact customer age is unavailable; only binary SeniorCitizen (0/1) is provided.",
+    "No behavioral engagement metrics (logins, support tickets, call drops, NPS) are included."
+  ]
+}

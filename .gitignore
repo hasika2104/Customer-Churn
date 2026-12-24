@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Runtime caches & temp files
+.mplcache/
+*.tmp
+*.log
+*.sqlite-journal
+*.db-wal
+*.db-shm
+
+# NOTE: Processed CSVs, SQLite DB, models, reports/figures, and exports
+# are intentionally kept so evaluators can launch the dashboard immediately without retraining.
